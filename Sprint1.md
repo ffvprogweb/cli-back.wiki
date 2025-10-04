@@ -1,0 +1,2 @@
+- O sistema deve permitir consultar o cliente pelo cpf
+- O sistema deve permitir agrupar a consulta de clientes pelo cep
