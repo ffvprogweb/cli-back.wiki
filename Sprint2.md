@@ -1,0 +1,2 @@
+- O sistema deve permitir o registro da Fatura para um cliente cadastrado
+- O sistema deve permitir a consulta da Fatura por CPF
